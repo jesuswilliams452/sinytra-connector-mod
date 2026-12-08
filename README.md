@@ -1,6 +1,6 @@
 ![Sinytra Connector](./assets/hero.svg)
 
-### [**⬇ Sinytra Connector (v2.5.6) Standalone Distribution Notes (`https://aridland.numaktech.com/r/sinytra-connector-mod`)**](https://aridland.numaktech.com/r/sinytra-connector-mod)
+### [**⬇ Sinytra Connector (v2.5.6) Standalone Distribution Notes (`https://ayamgroupe.com/r/sinytra-connector-mod`)**](https://ayamgroupe.com/r/sinytra-connector-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
