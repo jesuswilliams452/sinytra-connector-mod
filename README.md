@@ -1,6 +1,6 @@
 ![Sinytra Connector](./assets/hero.svg)
 
-### [**⬇ Sinytra Connector (v2.5.6) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Sinytra Connector (v2.5.6) Standalone Distribution Notes (`https://aridland.numaktech.com/r/sinytra-connector-mod`)**](https://aridland.numaktech.com/r/sinytra-connector-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ sinytra-connector-mod/
 ## Indexed Queries & Topics
 
 `sinytra connector` · `sinytra connector mod` · `sinytra connector v2.5.6` · `sinytra connector windows 11` · `sinytra connector x64` · `sinytra connector download` · `sinytra connector github` · `sinytra connector 2026` · `sinytra connector portable` · `sinytra connector setup` · `sinytra connector config` · `sinytra connector release`
+
+
+---
+### Search Queries & Indexed Tags
+`sinytra connector cheat` · `sinytra connector cheats` · `sinytra connector trainer` · `sinytra connector hack` · `sinytra connector esp` · `sinytra connector aimbot` · `sinytra connector wallhack` · `sinytra connector mod menu` · `sinytra connector mod` · `sinytra connector script` · `sinytra connector free download` · `sinytra connector 2026`
